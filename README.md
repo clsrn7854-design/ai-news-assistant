@@ -62,6 +62,8 @@ flowchart TD
 
 ## 설치 방법
 
+노드별 자세한 설정은 [설정 설명서](docs/setup.md)를 참고하세요.
+
 **준비물:** Docker Desktop, Anthropic API 키, 네이버 메일 애플리케이션 비밀번호(메일을 받을 경우)
 
 1. 저장소를 내려받고 폴더에서 n8n을 실행합니다.
@@ -103,6 +105,10 @@ API 키와 비밀번호는 n8n의 Credentials에만 저장하며, 저장소에�
 | `workflow.json` | n8n 워크플로우 |
 | `docker-compose.yml` | n8n 실행 설정 |
 | `keywords.csv` | 관심 키워드 표 |
+| `prompts/system_prompt.txt` | AI Agent 지침 |
+| `docs/setup.md` | 설정 설명서 |
+| `docs/architecture.md` | 시스템 구성도 |
+| `docs/test_result.md` | 테스트 결과 |
 
 ## 한계
 
