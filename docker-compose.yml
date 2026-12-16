@@ -1,0 +1,19 @@
+services:
+  n8n:
+    image: n8nio/n8n:3.6.4
+    container_name: n8n
+    restart: unless-stopped
+    ports:
+      # 내 컴퓨터에서만 접속할 수 있도록 127.0.0.1로 제한
+      - "127.0.0.1:5678:5678"
+    environment:
+      - TZ=Asia/Seoul
+      # 매일 오전 9시 예약 실행이 한국 시간으로 동작하도록 설정
+      - GENERIC_TIMEZONE=Asia/Seoul
+      - N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true
+    volumes:
+      # 워크플로우와 API 키 설정이 저장되는 곳
+      - n8n_data:/home/node/.n8n
+
+volumes:
+  n8n_data:
